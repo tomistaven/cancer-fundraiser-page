@@ -814,6 +814,11 @@ a.button:not([href]) {
   margin-bottom: 0;
 }
 
+/* The account details used to space the organizer line from the text. */
+.donation-text + .small {
+  margin-top: var(--space-3);
+}
+
 .access-info > :last-child {
   margin-bottom: 0;
 }
@@ -1205,14 +1210,6 @@ a.button:not([href]) {
     opacity: 0.8;
     transform: scale(0.95) translateY(2px);
     border-color: var(--color-accent);
-  }
-
-  .details--inline .detail-row {
-    flex-wrap: nowrap;
-  }
-
-  .details--inline {
-    grid-template-columns: 1fr 1fr;
   }
 
   .access-grid {
