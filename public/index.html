@@ -295,17 +295,17 @@
           <div class="support-tabs" data-tablist hidden>
             <button
               type="button"
-              id="tab-access"
-              class="pill-tab"
-              data-tab="access-panel"
-              data-i18n="support.tabAccess"
-            ></button>
-            <button
-              type="button"
               id="tab-donation"
               class="pill-tab"
               data-tab="donation-panel"
               data-i18n="support.tabDonation"
+            ></button>
+            <button
+              type="button"
+              id="tab-access"
+              class="pill-tab"
+              data-tab="access-panel"
+              data-i18n="support.tabAccess"
             ></button>
           </div>
 
@@ -318,6 +318,48 @@
               <h3 id="donation-title" data-i18n="donation.heading"></h3>
               <p data-i18n="donation.body"></p>
             </div>
+
+            <dl class="details details--inline">
+              <div class="detail-row">
+                <dt
+                  id="donation-account-label"
+                  data-i18n="donation.accountLabel"
+                ></dt>
+                <dd class="copyable">
+                  <span
+                    id="donation-account"
+                    class="mono-value"
+                    data-i18n="donation.account"
+                  ></span>
+                  <button
+                    type="button"
+                    class="copy-button"
+                    data-copy-target="donation-account"
+                    aria-describedby="donation-account-label"
+                    data-i18n="copy.label"
+                  ></button>
+                </dd>
+              </div>
+              <div class="detail-row">
+                <dt
+                  id="donation-recipient-label"
+                  data-i18n="donation.recipientLabel"
+                ></dt>
+                <dd class="copyable">
+                  <span
+                    id="donation-recipient"
+                    data-i18n="donation.recipient"
+                  ></span>
+                  <button
+                    type="button"
+                    class="copy-button"
+                    data-copy-target="donation-recipient"
+                    aria-describedby="donation-recipient-label"
+                    data-i18n="copy.label"
+                  ></button>
+                </dd>
+              </div>
+            </dl>
 
             <p class="small" data-i18n="donation.organizer"></p>
           </article>

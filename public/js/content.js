@@ -70,14 +70,18 @@ export const content = Object.freeze({
 
     "support.heading": "Näin voit auttaa",
     "support.intro":
-      "Lahjoitukset on suljettu toistaiseksi, koska pienkeräys on saavuttanut lahjoitusten enimmäismäärän. Voit yhä tukea Tuomasta seuraamalla hänen matkaansa.",
+      "Voit auttaa kahdella erillisellä tavalla. Lahjoitus ja maksullinen seuraaminen menevät eri tileille.",
     "support.period": "Keräysaika 12.10.2026–11.1.2027.",
-    "support.tabDonation": "Lahjoitus\u00a0(suljettu)",
+    "support.tabDonation": "Lahjoitus",
     "support.tabAccess": "Seuraa matkaa\u00a0(30\u00a0€)",
 
-    "donation.heading": "Lahjoitukset on suljettu",
+    "donation.heading": "Lahjoitus",
     "donation.body":
-      "Pienkeräys on saavuttanut lahjoitusten enimmäismäärän, joten lahjoituksia ei toistaiseksi oteta vastaan. Lämmin kiitos kaikille lahjoittaneille!",
+      "Lahjoita haluamasi summa. Lahjoitus on vastikkeeton: siitä ei saa mitään vastineeksi, eikä se anna pääsyä Instagram-seurantaan.",
+    "donation.accountLabel": "Tilinumero",
+    "donation.account": "FI55 5500 3920 3042 33",
+    "donation.recipientLabel": "Saaja",
+    "donation.recipient": "Tuomas Lappalainen",
     "donation.organizer":
       "Pienkeräysnumero RA/2026/1363. Keräyksen järjestäjät: Tuomas Lappalainen, Ritva Lappalainen ja Pertti Lappalainen.",
 
@@ -132,7 +136,7 @@ export const content = Object.freeze({
     "footer.privacy":
       "Sivusto ei käytä lomakkeita, evästeitä, analytiikkaa eikä tietokantoja. Maksun viestiä varten kirjoittamasi nimi ja Instagram-käyttäjänimi eivät lähde selaimestasi. Tuomas näkee tietosi vain tiliotteellaan ja käyttää Instagram-käyttäjänimeäsi ainoastaan seuraajaksi hyväksymiseen. Sivuston palvelin, Googlen Firebase Hosting, käsittelee kävijöiden IP-osoitteita väärinkäytösten estämiseksi ja käyttötilastoja varten ja säilyttää niitä Googlen mukaan muutaman kuukauden.",
     "footer.updatedLabel": "Sivu päivitetty",
-    "footer.updatedDate": "21.11.2026",
+    "footer.updatedDate": "24.11.2026",
     "footer.iconCredit": "Healing heart icons created by Slamlabs - Flaticon",
     "footer.iconCreditTitle": "healing heart icons",
     "footer.siteCredit": "Sivuston toteutus: Tomi Stavén",
@@ -207,14 +211,18 @@ export const content = Object.freeze({
 
     "support.heading": "How you can help",
     "support.intro":
-      "Donations are closed for now, as the small-scale collection has reached its donation limit. You can still support Tuomas by following his journey.",
+      "There are two separate ways to help. Donations and paid access go to different accounts.",
     "support.period": "Collection period 12.10.2026–11.1.2027.",
-    "support.tabDonation": "Donate\u00a0(closed)",
+    "support.tabDonation": "Donate",
     "support.tabAccess": "Follow the journey\u00a0(30\u00a0€)",
 
-    "donation.heading": "Donations are closed",
+    "donation.heading": "Donation",
     "donation.body":
-      "The small-scale collection has reached its donation limit, so donations are closed for now. A warm thank you to everyone who donated!",
+      "Donate any amount you like. A donation gives nothing in return and does not give access to the Instagram updates.",
+    "donation.accountLabel": "Account number",
+    "donation.account": "FI55 5500 3920 3042 33",
+    "donation.recipientLabel": "Recipient",
+    "donation.recipient": "Tuomas Lappalainen",
     "donation.organizer":
       "Small-scale collection (pienkeräys) number RA/2026/1363. Organizers: Tuomas Lappalainen, Ritva Lappalainen and Pertti Lappalainen.",
 
@@ -269,7 +277,7 @@ export const content = Object.freeze({
     "footer.privacy":
       "This site uses no forms, cookies, analytics or databases. The name and Instagram username you type for the payment message never leave your browser. Tuomas sees your details only on his bank statement and uses your Instagram username solely to approve your follow request. The site's server, Google's Firebase Hosting, processes visitors' IP addresses to prevent abuse and for usage statistics, and according to Google keeps them for a few months.",
     "footer.updatedLabel": "Page updated",
-    "footer.updatedDate": "21.11.2026",
+    "footer.updatedDate": "24.11.2026",
     "footer.iconCredit": "Healing heart icons created by Slamlabs - Flaticon",
     "footer.iconCreditTitle": "healing heart icons",
     "footer.siteCredit": "Website by Tomi Stavén",
