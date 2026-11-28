@@ -56,13 +56,15 @@ export const content = Object.freeze({
 
     "status.heading": "Tilanne nyt",
     "status.body":
-      "Tilanne stabiili. Sytostaattihoito gemsitabiinilla menossa. Pieniä kasvamisen merkkejä pääkasvaimessa ja satelliittipesäkkeen kasvua. Yhdessä imusolmukkeessa mahdollinen etäpesäke. Seuraava TT-kuvaus 2.11.2026.",
+      "Lääkärikäynnillä selvisi, että ensimmäisen hoitolinjan sytostaattihoidot (gemsitabiini ja sisplatiini) eivät enää pidättele syövän leviämistä, ja siksi siirrytään toisen linjan hoitoon (pemigatinibi). Kela on myöntänyt sille korvattavuuden. Pääkasvain on kasvanut, tosin maltillisesti, ja kaksi satelliittipesäkettä on myös hieman kasvanut. Toisen hoitolinjan hoidot alkavat ensi vuonna pienen hoitotauon jälkeen. Tarkoituksena on mennä hoitotauon aikana 7.12. Saksaan kokeellisiin hoitoihin, mikä on nyt mahdollista varainkeruun ja lahjoitusten ansiosta. Lisää uutisia Saksan hoitomatkasta, kun se on lähempänä.",
     "status.updatedLabel": "Päivitetty",
-    "status.updatedDate": "15.10.2026",
+    "status.updatedDate": "28.11.2026",
     "status.photo1Alt":
-      "Tuomas seisoo sairaalan pesuhuoneen peilin edessä infuusiotelineen vieressä",
+      "Tuomas istuu TT-laitteen tutkimuspöydällä ja hymyilee",
     "status.photo2Alt":
-      "Kanyyli ja infuusioletku kiinnitettynä käteen sairaalassa",
+      "Kädessä vuoronumerolappu: kutsunumero 16 sekä ajanvaraukset 24.11.2026 lääkärin vastaanotolle ja infuusiohoitoon",
+    "status.photo3Alt":
+      "Punoittava, läikikäs käsivarsi ja infuusioletku kädessä sairaalassa",
 
     "story.tabDiagnosis": "Diagnoosi",
     "story.tabTreatment": "Hoito Saksassa",
@@ -136,7 +138,7 @@ export const content = Object.freeze({
     "footer.privacy":
       "Sivusto ei käytä lomakkeita, evästeitä, analytiikkaa eikä tietokantoja. Maksun viestiä varten kirjoittamasi nimi ja Instagram-käyttäjänimi eivät lähde selaimestasi. Tuomas näkee tietosi vain tiliotteellaan ja käyttää Instagram-käyttäjänimeäsi ainoastaan seuraajaksi hyväksymiseen. Sivuston palvelin, Googlen Firebase Hosting, käsittelee kävijöiden IP-osoitteita väärinkäytösten estämiseksi ja käyttötilastoja varten ja säilyttää niitä Googlen mukaan muutaman kuukauden.",
     "footer.updatedLabel": "Sivu päivitetty",
-    "footer.updatedDate": "24.11.2026",
+    "footer.updatedDate": "28.11.2026",
     "footer.iconCredit": "Healing heart icons created by Slamlabs - Flaticon",
     "footer.iconCreditTitle": "healing heart icons",
     "footer.siteCredit": "Sivuston toteutus: Tomi Stavén",
@@ -197,13 +199,15 @@ export const content = Object.freeze({
 
     "status.heading": "Current status",
     "status.body":
-      "The situation is stable. Chemotherapy with gemcitabine is under way. There are small signs of growth in the main tumour and growth of a satellite lesion. One lymph node may contain a metastasis. The next CT scan is on 2.11.2026.",
+      "At the doctor's appointment it turned out that the first-line chemotherapy (gemcitabine and cisplatin) is no longer holding back the spread of the cancer, so treatment moves to the second line (pemigatinib). Kela, the Social Insurance Institution of Finland, has approved reimbursement for it. The main tumour has grown, although moderately, and two satellite lesions have also grown slightly. Second-line treatment starts next year after a short treatment break. The plan is to go to Germany for the experimental treatments during the break, on 7 December, which the fundraising and donations have now made possible. More news about the trip to Germany when it gets closer.",
     "status.updatedLabel": "Updated",
-    "status.updatedDate": "15.10.2026",
+    "status.updatedDate": "28.11.2026",
     "status.photo1Alt":
-      "Tuomas in a hospital bathroom mirror, standing next to an infusion stand",
+      "Tuomas sitting on the table of a CT scanner, smiling",
     "status.photo2Alt":
-      "An IV cannula and tubing taped to a hand in hospital",
+      "A queue ticket held in a hand: call number 16 and appointments on 24.11.2026 for a doctor's visit and infusion treatment",
+    "status.photo3Alt":
+      "A red, blotchy forearm with an IV line in the hand, in hospital",
 
     "story.tabDiagnosis": "Diagnosis",
     "story.tabTreatment": "Treatment",
@@ -277,7 +281,7 @@ export const content = Object.freeze({
     "footer.privacy":
       "This site uses no forms, cookies, analytics or databases. The name and Instagram username you type for the payment message never leave your browser. Tuomas sees your details only on his bank statement and uses your Instagram username solely to approve your follow request. The site's server, Google's Firebase Hosting, processes visitors' IP addresses to prevent abuse and for usage statistics, and according to Google keeps them for a few months.",
     "footer.updatedLabel": "Page updated",
-    "footer.updatedDate": "24.11.2026",
+    "footer.updatedDate": "28.11.2026",
     "footer.iconCredit": "Healing heart icons created by Slamlabs - Flaticon",
     "footer.iconCreditTitle": "healing heart icons",
     "footer.siteCredit": "Website by Tomi Stavén",
