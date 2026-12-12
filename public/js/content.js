@@ -44,7 +44,7 @@ export const content = Object.freeze({
 
     "treatment.heading": "Hoito Saksassa",
     "treatment.body":
-      "Hoito on LANEX-DC®Hoito on LANEX-DC®, jossa Tuomaksen omista soluista valmistetaan dendriittisoluja. Hoitopaikka on Labor Dr. Gansauge Bergissä, Saksassa. Hoitoon kuuluvat solujen valmistus laboratoriossa, laadunvarmistus sekä tutkimus, verinäyte, infuusiot ja ihonalaiset pistokset., jossa Tuomaksen omista soluista valmistetaan dendriittisoluja. Hoitopaikka on Bergissä, Saksassa (Labor Dr. Gansauge). Hoitoon kuuluvat solujen valmistus laboratoriossa, laadunvarmistus sekä tutkimus, verinäyte, infuusiot ja ihonalaiset pistokset.",
+      "Hoito on LANEX-DC®, jossa Tuomaksen omista soluista valmistetaan dendriittisoluja. Hoitopaikka on Labor Dr. Gansauge Bergissä, Saksassa. Hoitoon kuuluvat solujen valmistus laboratoriossa, laadunvarmistus sekä tutkimus, verinäyte, infuusiot ja ihonalaiset pistokset.",
     "treatment.costsHeading": "Kustannukset",
     "treatment.costs":
       "Laboratorion ennakkolasku (15.9.2026) on yhteensä 29\u00a0734\u00a0€: dendriittisolujen valmistus 25\u00a0594\u00a0€, solujen tutkimus- ja turvallisuustestit 2\u00a0991\u00a0€ sekä hoitotoimenpiteet ja lääkärin työ 1\u00a0149\u00a0€.",
