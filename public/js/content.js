@@ -1,5 +1,3 @@
-// Flat keys match the data-i18n attributes one to one, so a missing
-// translation is easy to spot.
 export const content = Object.freeze({
   fi: Object.freeze({
     "meta.title": "Tuomaksen syöpämatka",
@@ -56,15 +54,13 @@ export const content = Object.freeze({
 
     "status.heading": "Tilanne nyt",
     "status.body":
-      "Lääkärikäynnillä selvisi, että ensimmäisen hoitolinjan sytostaattihoidot (gemsitabiini ja sisplatiini) eivät enää pidättele syövän leviämistä, ja siksi siirrytään toisen linjan hoitoon (pemigatinibi). Kela on myöntänyt sille korvattavuuden. Pääkasvain on kasvanut, tosin maltillisesti, ja kaksi satelliittipesäkettä on myös hieman kasvanut. Toisen hoitolinjan hoidot alkavat ensi vuonna pienen hoitotauon jälkeen. Tarkoituksena on mennä hoitotauon aikana 7.12. Saksaan kokeellisiin hoitoihin, mikä on nyt mahdollista varainkeruun ja lahjoitusten ansiosta. Lisää uutisia Saksan hoitomatkasta, kun se on lähempänä.",
+      "Matka Saksaan Müncheniin ja sieltä noin 75 kilometrin matka Uberillä Bergiin toteutui 7.12. Ensimmäinen hoitopäivä oli 8.12. LDG laboratories Dr. Gansauge GmbH:ssa (2 dl verta ja vitamiinipistoksia). Kaikki sujui hyvin ja palvelu oli ensiluokkaista. Keräykseen on saatu myös uusi rahankeräyslupa numerolla RA/2026/1738 — tili on edelleen sama.",
     "status.updatedLabel": "Päivitetty",
-    "status.updatedDate": "28.11.2026",
+    "status.updatedDate": "12.12.2026",
     "status.photo1Alt":
-      "Tuomas istuu TT-laitteen tutkimuspöydällä ja hymyilee",
+      "LDG laboratories Dr. Gansauge GmbH:n rakennus Bergissä pilvisenä päivänä, edessä pysäköityjä autoja",
     "status.photo2Alt":
-      "Kädessä vuoronumerolappu: kutsunumero 16 sekä ajanvaraukset 24.11.2026 lääkärin vastaanotolle ja infuusiohoitoon",
-    "status.photo3Alt":
-      "Punoittava, läikikäs käsivarsi ja infuusioletku kädessä sairaalassa",
+      "Tuomas istuu hoitotuolissa ja hänellä on tippa/infuusio käsivarressa",
 
     "story.tabDiagnosis": "Diagnoosi",
     "story.tabTreatment": "Hoito Saksassa",
@@ -73,7 +69,7 @@ export const content = Object.freeze({
     "support.heading": "Näin voit auttaa",
     "support.intro":
       "Voit auttaa kahdella erillisellä tavalla. Lahjoitus ja maksullinen seuraaminen menevät eri tileille.",
-    "support.period": "Keräysaika 12.10.2026–11.1.2027.",
+    "support.period": "Keräysaika 9.12.2026-8.3.2027.",
     "support.tabDonation": "Lahjoitus",
     "support.tabAccess": "Seuraa matkaa\u00a0(30\u00a0€)",
 
@@ -85,7 +81,7 @@ export const content = Object.freeze({
     "donation.recipientLabel": "Saaja",
     "donation.recipient": "Tuomas Lappalainen",
     "donation.organizer":
-      "Pienkeräysnumero RA/2026/1363. Keräyksen järjestäjät: Tuomas Lappalainen, Ritva Lappalainen ja Pertti Lappalainen.",
+      "Rahankeräysnumero RA/2026/1738. Keräyksen järjestäjät: Tuomas Lappalainen, Ritva Lappalainen ja Pertti Lappalainen.",
 
     "access.heading": "Seuraa Tuomaksen matkaa\u00a0(30\u00a0€)",
     "access.body":
@@ -110,7 +106,7 @@ export const content = Object.freeze({
     "access.qrButton": "Avaa Instagram",
     "thanks.heading": "Kiitos",
     "thanks.text":
-      "Kiitos, että pysähdyit tutustumaan sivuun. Se merkitsee paljon, oli kyse sitten lahjoituksesta tai pelkästä ystävällisestä ajatuksesta. – Tuomas",
+      "Kiitos, että pysähdyit tutustumaan sivuun. Se merkitsee paljon, oli kyse sitten lahjoituksesta tai pelkästä ystävällisestä ajatuksesta. - Tuomas",
     "thanks.photoAlt":
       "Tuomas istuu sohvalla ja pitää sylissään pientä valkoista koiraa",
     "access.qrAlt": "QR-koodi Tuomaksen Instagram-profiiliin",
@@ -126,19 +122,19 @@ export const content = Object.freeze({
     "message.fallback":
       "Unohtuiko viesti tai menikö käyttäjänimi väärin? Lähetä Tuomakselle yksityisviesti Instagramissa siltä tililtä, jonka haluat lisätä, ja kerro maksajan nimi.",
 
-    "error.invalid_name": "Kirjoita nimesi (2–60 merkkiä).",
+    "error.invalid_name": "Kirjoita nimesi (2-60 merkkiä).",
     "error.invalid_instagram":
       "Tarkista Instagram-käyttäjänimi. Sallittuja ovat kirjaimet, numerot, piste ja alaviiva, enintään 30 merkkiä.",
 
     "footer.organizerHeading": "Järjestäjä",
     "footer.organizer":
-      "Tuomas Lappalainen, Ritva Lappalainen ja Pertti Lappalainen. Pienkeräysnumero RA/2026/1363, keräysaika 12.10.2026–11.1.2027.",
+      "Tuomas Lappalainen, Ritva Lappalainen ja Pertti Lappalainen. Rahankeräysnumero RA/2026/1738, keräysaika 9.12.2026-8.3.2027.",
     "footer.instagramLabel": "Tuomas Instagramissa",
     "footer.privacyHeading": "Tietosuoja",
     "footer.privacy":
       "Sivusto ei käytä lomakkeita, evästeitä, analytiikkaa eikä tietokantoja. Maksun viestiä varten kirjoittamasi nimi ja Instagram-käyttäjänimi eivät lähde selaimestasi. Tuomas näkee tietosi vain tiliotteellaan ja käyttää Instagram-käyttäjänimeäsi ainoastaan seuraajaksi hyväksymiseen. Sivuston palvelin, Googlen Firebase Hosting, käsittelee kävijöiden IP-osoitteita väärinkäytösten estämiseksi ja käyttötilastoja varten ja säilyttää niitä Googlen mukaan muutaman kuukauden.",
     "footer.updatedLabel": "Sivu päivitetty",
-    "footer.updatedDate": "28.11.2026",
+    "footer.updatedDate": "12.12.2026",
     "footer.iconCredit": "Healing heart icons created by Slamlabs - Flaticon",
     "footer.iconCreditTitle": "healing heart icons",
     "footer.siteCredit": "Sivuston toteutus: Tomi Stavén",
@@ -199,15 +195,13 @@ export const content = Object.freeze({
 
     "status.heading": "Current status",
     "status.body":
-      "At the doctor's appointment it turned out that the first-line chemotherapy (gemcitabine and cisplatin) is no longer holding back the spread of the cancer, so treatment moves to the second line (pemigatinib). Kela, the Social Insurance Institution of Finland, has approved reimbursement for it. The main tumour has grown, although moderately, and two satellite lesions have also grown slightly. Second-line treatment starts next year after a short treatment break. The plan is to go to Germany for the experimental treatments during the break, on 7 December, which the fundraising and donations have now made possible. More news about the trip to Germany when it gets closer.",
+      "Travel to Munich, Germany, followed by an ~75 km Uber ride to Berg, took place on 7 December. The first treatment day was 8 December at LDG laboratories Dr. Gansauge GmbH (2 dl blood draw and vitamin injections). Everything went well and the service was first-class. A new fundraising permit number, RA/2026/1738, has also been issued — the bank account remains the same.",
     "status.updatedLabel": "Updated",
-    "status.updatedDate": "28.11.2026",
+    "status.updatedDate": "12.12.2026",
     "status.photo1Alt":
-      "Tuomas sitting on the table of a CT scanner, smiling",
+      "Exterior of the LDG laboratories Dr. Gansauge GmbH building in Berg on an overcast day with parked cars in front",
     "status.photo2Alt":
-      "A queue ticket held in a hand: call number 16 and appointments on 24.11.2026 for a doctor's visit and infusion treatment",
-    "status.photo3Alt":
-      "A red, blotchy forearm with an IV line in the hand, in hospital",
+      "Tuomas reclining in a treatment chair with an infusion line on his arm",
 
     "story.tabDiagnosis": "Diagnosis",
     "story.tabTreatment": "Treatment",
@@ -216,7 +210,7 @@ export const content = Object.freeze({
     "support.heading": "How you can help",
     "support.intro":
       "There are two separate ways to help. Donations and paid access go to different accounts.",
-    "support.period": "Collection period 12.10.2026–11.1.2027.",
+    "support.period": "Collection period 9.12.2026-8.3.2027.",
     "support.tabDonation": "Donate",
     "support.tabAccess": "Follow the journey\u00a0(30\u00a0€)",
 
@@ -228,7 +222,7 @@ export const content = Object.freeze({
     "donation.recipientLabel": "Recipient",
     "donation.recipient": "Tuomas Lappalainen",
     "donation.organizer":
-      "Small-scale collection (pienkeräys) number RA/2026/1363. Organizers: Tuomas Lappalainen, Ritva Lappalainen and Pertti Lappalainen.",
+      "Fundraising permit number RA/2026/1738. Organizers: Tuomas Lappalainen, Ritva Lappalainen and Pertti Lappalainen.",
 
     "access.heading": "Follow Tuomas' journey\u00a0(30\u00a0€)",
     "access.body":
@@ -253,7 +247,7 @@ export const content = Object.freeze({
     "access.qrButton": "Open Instagram",
     "thanks.heading": "Thank you",
     "thanks.text":
-      "Thank you for taking a moment to look at this page. It means a lot, whether you donate or simply send a kind thought. – Tuomas",
+      "Thank you for taking a moment to look at this page. It means a lot, whether you donate or simply send a kind thought. - Tuomas",
     "thanks.photoAlt":
       "Tuomas sitting on a sofa holding a small white dog",
     "access.qrAlt": "QR code for Tuomas' Instagram profile",
@@ -269,19 +263,19 @@ export const content = Object.freeze({
     "message.fallback":
       "Forgot the message or mistyped your username? Send Tuomas a direct message on Instagram from the account you want added, and tell him the payer's name.",
 
-    "error.invalid_name": "Enter your name (2–60 characters).",
+    "error.invalid_name": "Enter your name (2-60 characters).",
     "error.invalid_instagram":
       "Check your Instagram username. Letters, numbers, dots and underscores are allowed, up to 30 characters.",
 
     "footer.organizerHeading": "Organizer",
     "footer.organizer":
-      "Tuomas Lappalainen, Ritva Lappalainen and Pertti Lappalainen. Small-scale collection (pienkeräys) number RA/2026/1363, collection period 12.10.2026–11.1.2027.",
+      "Tuomas Lappalainen, Ritva Lappalainen and Pertti Lappalainen. Fundraising permit number RA/2026/1738, collection period 9.12.2026-8.3.2027.",
     "footer.instagramLabel": "Tuomas on Instagram",
     "footer.privacyHeading": "Privacy",
     "footer.privacy":
       "This site uses no forms, cookies, analytics or databases. The name and Instagram username you type for the payment message never leave your browser. Tuomas sees your details only on his bank statement and uses your Instagram username solely to approve your follow request. The site's server, Google's Firebase Hosting, processes visitors' IP addresses to prevent abuse and for usage statistics, and according to Google keeps them for a few months.",
     "footer.updatedLabel": "Page updated",
-    "footer.updatedDate": "28.11.2026",
+    "footer.updatedDate": "12.12.2026",
     "footer.iconCredit": "Healing heart icons created by Slamlabs - Flaticon",
     "footer.iconCreditTitle": "healing heart icons",
     "footer.siteCredit": "Website by Tomi Stavén",

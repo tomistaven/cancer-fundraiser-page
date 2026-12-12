@@ -648,6 +648,10 @@ a.button:not([href]) {
   margin-top: var(--space-3);
 }
 
+.story-photos--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
 .story-photos--three {
   grid-template-columns: repeat(3, minmax(0, 1fr));
 }
@@ -1083,6 +1087,10 @@ a.button:not([href]) {
 
 /* Phones */
 @media (max-width: 30rem) {
+  .story-photos--two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   /* Three photos side by side would be about 75 px wide, so the first one
      takes a row of its own. */
   .story-photos--three {
