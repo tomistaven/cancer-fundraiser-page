@@ -54,7 +54,9 @@ export const content = Object.freeze({
 
     "status.heading": "Tilanne nyt",
     "status.body":
-      "Matka Saksaan Müncheniin ja sieltä noin 75 kilometrin matka Uberillä Bergiin toteutui 7.12. Ensimmäinen hoitopäivä oli 8.12. LDG laboratories Dr. Gansauge GmbH:ssa (2 dl verta ja vitamiinipistoksia). Kaikki sujui hyvin ja palvelu oli ensiluokkaista. Keräykseen on saatu myös uusi rahankeräyslupa numerolla RA/2026/1738 — tili on edelleen sama.",
+      "Matka Saksaan Müncheniin ja sieltä noin 75 kilometrin matka Uberillä Bergiin toteutui 7.12. Ensimmäinen hoitopäivä oli 8.12. LDG laboratories Dr. Gansauge GmbH:ssa (2 dl verta ja vitamiinipistoksia). Kaikki sujui hyvin ja palvelu oli ensiluokkaista.",
+    "status.permit":
+      "Keräykseen on saatu myös uusi rahankeräyslupa numerolla RA/2026/1738. Tili on edelleen sama.",
     "status.updatedLabel": "Päivitetty",
     "status.updatedDate": "12.12.2026",
     "status.photo1Alt":
@@ -195,7 +197,9 @@ export const content = Object.freeze({
 
     "status.heading": "Current status",
     "status.body":
-      "Travel to Munich, Germany, followed by an ~75 km Uber ride to Berg, took place on 7 December. The first treatment day was 8 December at LDG laboratories Dr. Gansauge GmbH (2 dl blood draw and vitamin injections). Everything went well and the service was first-class. A new fundraising permit number, RA/2026/1738, has also been issued — the bank account remains the same.",
+      "Travel to Munich, Germany, followed by an ~75 km Uber ride to Berg, took place on 7 December. The first treatment day was 8 December at LDG laboratories Dr. Gansauge GmbH (2 dl blood draw and vitamin injections). Everything went well and the service was first-class.",
+    "status.permit":
+      "A new fundraising permit number, RA/2026/1738, has also been issued. The bank account remains the same.",
     "status.updatedLabel": "Updated",
     "status.updatedDate": "12.12.2026",
     "status.photo1Alt":
